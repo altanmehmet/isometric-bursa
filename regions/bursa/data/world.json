@@ -1,0 +1,162 @@
+{
+  "tile_size": 512,
+  "native_zoom": 8,
+  "min_zoom": 2,
+  "bounds": [
+    [
+      -24576,
+      -91136
+    ],
+    [
+      25600,
+      37888
+    ]
+  ],
+  "origin": [
+    -98304,
+    -32768
+  ],
+  "size": [
+    163840,
+    65536
+  ],
+  "enu2px": [
+    [
+      3.6252311481465997,
+      -1.6904730469627978,
+      0
+    ],
+    [
+      -1.1953449549204793,
+      -2.5634255282231537,
+      -2.8284271247461903
+    ]
+  ],
+  "camera": {
+    "region": "bursa",
+    "origin": {
+      "lat": 40.183929,
+      "lon": 29.061759,
+      "h": 0
+    },
+    "headingDeg": 25,
+    "pitchDeg": 45,
+    "mpp": 0.25,
+    "tile": 1024
+  },
+  "title": "Bursa",
+  "credits": [
+    "Map data © OpenStreetMap contributors",
+    "Terrain: Copernicus DEM © DLR, Airbus DS",
+    "Building footprints: Overture Maps Foundation, Microsoft (ODbL-1.0)",
+    "Buildings & heights: TUM GlobalBuildingAtlas LoD1 (non-commercial / academic)",
+    "Land cover: Copernicus Sentinel-2 L2A & ESA WorldCover 2021 (CC BY 4.0)",
+    "Pilot geometrik render; eksik yükseklikler uydu tahminidir."
+  ],
+  "airport": null,
+  "areas": [
+    {
+      "id": "bursa-pilot",
+      "title": "Ulu Cami · Koza Han · Tophane"
+    },
+    {
+      "id": "bursa-historic",
+      "title": "Muradiye · Kültürpark · Heykel · Yeşil · Emir Sultan"
+    },
+    {
+      "id": "bursa-yildirim",
+      "title": "Yıldırım · Erikli · Arabayatağı · Duaçınarı"
+    },
+    {
+      "id": "bursa-osmangazi-north",
+      "title": "Santral Garaj · Kent Meydanı · Soğanlı · Hüdavendigar"
+    },
+    {
+      "id": "bursa-dikkaldirim",
+      "title": "Odunluk · Hüdavendigar · Dikkaldırım"
+    },
+    {
+      "id": "bursa-nilufer-east",
+      "title": "Acemler · Beşevler · İhsaniye · FSM · Ataevler"
+    },
+    {
+      "id": "bursa-nilufer-guney",
+      "title": "Üçevler · Alaaddinbey · Doburca"
+    },
+    {
+      "id": "bursa-emek-yunuseli",
+      "title": "Fethiye · Emek · Hamitler · Yunuseli"
+    },
+    {
+      "id": "bursa-panayir",
+      "title": "Panayır · Doğanevler"
+    },
+    {
+      "id": "bursa-yildirim-kuzey",
+      "title": "Sakarya · Samanlı · Vakıf"
+    },
+    {
+      "id": "bursa-yildirim-dogu",
+      "title": "Esenevler · Yiğitler · Şirinevler · Değirmenönü"
+    },
+    {
+      "id": "bursa-yildirim-guney",
+      "title": "Teferrüç · Piremir · Akçağlayan · Kaplıkaya"
+    },
+    {
+      "id": "bursa-ozluce-kuzey",
+      "title": "Özlüce kuzeyi · Minareliçavuş bağlantısı"
+    },
+    {
+      "id": "bursa-urunlu",
+      "title": "Ürünlü · Özlüce batı bağlantısı"
+    },
+    {
+      "id": "bursa-gorukle",
+      "title": "Görükle · Dumlupınar · Balkan · Kurtuluş · İrfaniye"
+    },
+    {
+      "id": "bursa-gorukle-kampus",
+      "title": "Uludağ Üniversitesi Görükle Kampüsü · Ürünlü bağlantısı"
+    },
+    {
+      "id": "bursa-gorukle-guney",
+      "title": "Kızılcıklı · 30 Ağustos Zafer"
+    },
+    {
+      "id": "bursa-nilufer-west",
+      "title": "Özlüce · Ertuğrul · 23 Nisan · Altınşehir"
+    }
+  ],
+  "layers": {
+    "photo": 2653,
+    "art": 0
+  },
+  "attributions": [
+    "© OpenStreetMap contributors (ODbL)",
+    "Copernicus DEM GLO-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA"
+  ],
+  "format": "avif",
+  "files": {
+    "tiles-map": "tiles-map.dcae8fe97e.json",
+    "tiles-photo": "tiles-photo.dcae8fe97e.json",
+    "tiles-fg": "tiles-fg.33ec94f166.json",
+    "borders": "borders.97d170e155.json",
+    "labels": "labels.ed12def9de.json",
+    "roads": "roads.8893081b3a.json",
+    "trains": "trains.37a1e55899.json",
+    "search": "search.44b25252e5.json"
+  },
+  "previews": {
+    "bursa": {
+      "land": {
+        "file": "preview/bursa-land.73b407cbf3.avif",
+        "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABwBACdASoYABMAPu1mr1AppSSiqAqpMB2JQBadAC6Atl/fZM35qei5RHiLOAD96T2wTHD8YfZusR31H3vxFPcXQjhwKdrpZ0Zm7O8Ive7EpTMFcpzEUtvuWHM7tZVtgtRYs4ks3GN0qelaxwbiVE++BeJJgzaZzafdTmOvLsq9v0eAAAA="
+      },
+      "port": {
+        "file": "preview/bursa-port.c2ba8be822.avif",
+        "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAADwBQCdASoYADUAPuFcpk2opSOiN/gIARAcCWUAzcBalM23VG2iliHuz+HuKEoW9j39phjPnx9CwAD+4EpVnURZTxiDfTiN8WktsG69KNzA3d1+ywDupwCUzuBgBXwKiO/L5bYJ5vv6HiMkWxOjeRW1uUGznoDaqcs6xS3uhdS5vPbfTgW1iSNPbCvNUlCkrvjTmxUVJwxI99Fx3ty4AAAA"
+      }
+    }
+  }
+}

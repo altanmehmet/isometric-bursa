@@ -1,0 +1,1 @@
+function e(e,t){let n=e.getTransform(),r=Math.hypot(n.a,n.b)||1,i=Math.min(2.5,.3*(t??r));i<.4||(e.lineWidth=i/r,e.lineJoin=`round`,e.strokeStyle=`rgba(34,36,42,0.85)`,e.stroke())}export{e as t};

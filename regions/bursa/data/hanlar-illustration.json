@@ -1,0 +1,116 @@
+{
+  "id": "hanlar",
+  "x": -1230,
+  "y": -1810,
+  "width": 2420,
+  "height": 1450,
+  "feather": 170,
+  "detail": 1.3,
+  "anchors": [
+    "Pirinç Han",
+    "Kapalı Çarşı · Bedesten",
+    "Fidan Han",
+    "Ulu Cami",
+    "Koza Han",
+    "Gazi Orhan Camii"
+  ],
+  "file": "hanlar-illustration.1973bc610150.webp",
+  "sourceTiles": [
+    "-2_-2",
+    "-1_-2",
+    "0_-2",
+    "1_-2",
+    "-2_-1",
+    "-1_-1",
+    "0_-1",
+    "1_-1"
+  ],
+  "patches": [
+    {
+      "id": "hanlar",
+      "x": -1230,
+      "y": -1810,
+      "width": 2420,
+      "height": 1450,
+      "feather": 170,
+      "detail": 1.3,
+      "anchors": [
+        "Pirinç Han",
+        "Kapalı Çarşı · Bedesten",
+        "Fidan Han",
+        "Ulu Cami",
+        "Koza Han",
+        "Gazi Orhan Camii"
+      ],
+      "file": "hanlar-illustration.1973bc610150.webp",
+      "sourceTiles": [
+        "-2_-2",
+        "-1_-2",
+        "0_-2",
+        "1_-2",
+        "-2_-1",
+        "-1_-1",
+        "0_-1",
+        "1_-1"
+      ]
+    },
+    {
+      "id": "tophane",
+      "x": -2780,
+      "y": -1900,
+      "width": 1690,
+      "height": 1390,
+      "feather": 150,
+      "detail": 1.17,
+      "anchors": [
+        "Tophane · Saat Kulesi",
+        "Osman & Orhan Gazi Türbeleri"
+      ],
+      "file": "tophane-illustration.51dffaa47ab8.webp",
+      "sourceTiles": [
+        "-3_-2",
+        "-2_-2",
+        "-3_-1",
+        "-2_-1"
+      ]
+    },
+    {
+      "id": "irgandi",
+      "x": 2400,
+      "y": -1780,
+      "width": 1600,
+      "height": 1440,
+      "feather": 150,
+      "detail": 1.25,
+      "anchors": [
+        "Irgandı Köprüsü"
+      ],
+      "file": "irgandi-illustration.4a85a64e84c9.webp",
+      "sourceTiles": [
+        "2_-2",
+        "3_-2",
+        "2_-1",
+        "3_-1"
+      ]
+    }
+  ],
+  "area": "bursa-historic",
+  "source": "center-render",
+  "camera": {
+    "region": "bursa",
+    "origin": {
+      "lat": 40.183929,
+      "lon": 29.061759,
+      "h": 0
+    },
+    "headingDeg": 25,
+    "pitchDeg": 45,
+    "mpp": 0.25,
+    "tile": 1024
+  },
+  "quiz": {
+    "kubbeler": "bursa-clue-kubbeler.356056845ef6.webp",
+    "avlu": "bursa-clue-avlu.127dbc9798f0.webp",
+    "kule": "bursa-clue-kule.195be4242089.webp"
+  }
+}

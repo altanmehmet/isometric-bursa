@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://altanmehmet.github.io/isometric-bursa/sitemap.xml
